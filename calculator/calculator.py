@@ -21,6 +21,7 @@ print("1. Addition")
 print("2. Subtraction")
 print("3. Multiplication")
 print("4. Division")
+print("5.modular operation (//)")
 
 choice = int(input("Choose operation: "))
 
@@ -41,5 +42,7 @@ elif choice == 3:
 elif choice == 4:
     print(divide(FirstNumber, SecondNumber))
 
+elif choice == 5:
+    print("---------------------")
 else:
-    print("Invalid choice")
+   print("Invalid choice")
